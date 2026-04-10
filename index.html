@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+   <audio autoplay muted loop id="bgMusic">
+  <source src="last.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  document.addEventListener("click", () => {
+    const music = document.getElementById("bgMusic");
+    music.muted = false;
+    music.play();
+  }, { once: true });
+</script>
+
+<script>
+  const password = "Alhamdullilah";
+  const user = prompt("Parolni kiriting:");
+
+  if (user !== password) {
+    alert("Parol noto‘g‘ri!");
+    window.location.href = "http://127.0.0.1:5501/index.html";
+  }
+</script>
+
+
+    <header>
+      <nav class="ca">
+        <div class="container">
+          <div class="nav-parent">
+            <div class="nud">
+              <h3 class="sa">Get early access on launches and offers.</h3>
+              <a href="#"><p class="da">Sign Up For Texts</p></a>
+            </div>
+            <div class="na">
+              <img src="us 1 (1).png" alt="" />
+              <select class="select" name="language" id="lang">
+                <option value="uz">USD</option>
+                <option value="ru">RUS</option>
+                <option value="eng">UZB</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <nav>
+        <div class="container">
+          <div class="nav-2">
+            <div class="zas">
+              <a class="hash" href="./index.html">Men</a>
+              <a class="hash" href="./about.html">About</a>
+              <a class="hash" href="./everworldstories.html"
+                >Everworld Stories</a
+              >
+            </div>
+            <div>
+              <h2 class="var">E V E R L A N E</h2>
+            </div>
+            <div class="pa">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <i class="fa-regular fa-user"></i>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <div>
+          <ol class="sad">
+            <li><a class="sar" href="#">Holiday Gifting</a></li>
+            <li><a class="sar" href="#">New Arrivals</a></li>
+            <li><a class="sar" href="#">Best-Sellers</a></li>
+            <li><a class="sar" href="#">Clothing</a></li>
+            <li><a class="sar" href="#">Tops & Sweaters</a></li>
+            <li><a class="sar" href="#">Pants & Jeans</a></li>
+            <li><a class="sar" href="#">Outerwear</a></li>
+            <li><a class="sar" href="#">Shoes & Bags</a></li>
+            <li><a class="xar" href="#">Sale</a></li>
+          </ol>
+        </div>
+      </section>
+      <section class="orif">
+        <div class="dar">
+          <h2>Your Cozy Era</h2>
+          <p>Get peak comfy-chic with new winter essentials.</p>
+          <a href="./store.html"><button>SHOP NOW</button></a>
+        </div>
+      </section>
+      <p class="p">Shop by Category</p>
+      <section>
+        <div class="container">
+          <div class="text">
+            <div class="smth">
+              <img class="iml" src="images/image (4).png" alt="" />
+              <p>SHIRTS</p>
+            </div>
+            <div class="smth">
+              <img class="iml" src="images/image (5).png" alt="" />
+              <p>DENIM</p>
+            </div>
+            <div class="smth">
+              <img class="iml" src="images/image (6).png" alt="" />
+              <p>TEES</p>
+            </div>
+            <div class="smth">
+              <img class="iml" src="images/image (7).png" alt="" />
+              <p>PANTS</p>
+            </div>
+            <div class="smth">
+              <img class="iml" src="images/image (8).png" alt="" />
+              <p>SWEATERS</p>
+            </div>
+            <div class="smth">
+              <img class="iml" src="images/image (9).png" alt="" />
+              <p>OUTERWEAR</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <div class="ra-parent">
+            <div class="ma">
+              <p>New Arrivals</p>
+              <button>SHOP THE LATEST</button>
+            </div>
+            <div class="ga">
+              <p>Best-Sellers</p>
+              <button>SHOP YOUR FAVORITES</button>
+            </div>
+            <div class="ra">
+              <p>The Holiday Outfit</p>
+              <button>SHOP OCCASION</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <div class="ha">
+            <h2>We’re on a Mission To Clean Up the Industry</h2>
+            <p>Read about our progress in our latest Impact Report.</p>
+            <button>LEARN MORE</button>
+          </div>
+        </div>
+      </section>
+      <div class="ccl">
+        <h2>Everlane Favorites</h2>
+        <p>
+          Beautifully Functional. Purposefully Designed. Consciously Crafted.
+        </p>
+      </div>
+      <section>
+        <div class="container">
+          <div class="df">
+            <div class="dax">
+              <img src="images/image (11).png" alt="" />
+              <div class="dix">
+                <h2>The Waffle Long-Sleeve Crew</h2>
+                <h3>$60</h3>
+              </div>
+              <h2>Bone</h2>
+            </div>
+            <div class="dax">
+              <img src="images/image (12).png" alt="" />
+              <div class="dix">
+                <h2>The Bomber Jacket | Uniform</h2>
+                <h3>$148</h3>
+              </div>
+              <h2>Toasted Coconut</h2>
+            </div>
+            <div class="dax">
+              <img src="images/image (13).png" alt="" />
+              <div class="dix">
+                <h2>The Slim 4-Way Stretch Organic Jean | Uniform</h2>
+                <h3>$98</h3>
+              </div>
+              <h2>Dark Indigo</h2>
+            </div>
+            <div class="dax">
+              <img src="images/image (14).png" alt="" />
+              <div class="dix">
+                <h2>The Waffle Long-Sleeve Crew</h2>
+                <h3>$60</h3>
+              </div>
+              <h2>Bone</h2>
+            </div>
+            
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <div class="fad">
+            <div class="kal">
+              <p>People Are Talking</p>
+              <img src="images/Frame 1.png" alt="" />
+              <h2>
+                “Love this shirt! Fits perfectly and the fabric is thick without
+                being stiff.”
+              </h2>
+              <h3>-- JonSnSF, The Heavyweight Overshirt</span></h3>
+              <img class="vali" src="images/Vector (7).png" alt="">
+              <img class="ali" src="images/Vector (8).png" alt="">
+            </div>
+            <div><img src="images/image (15).png" alt="" ></div>
+            
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <div class="ol">
+            <div class="lak">
+              <h2>Our Holiday Gift Picks</h2>
+              <img src="images/image (17).png" alt="">
+              <p>The best presents for everyone on your list.</p>
+              <h3>Read More</h3>
+            </div>
+            <div class="yu">
+              <h2>Cleaner Fashion</h2>
+              <img src="images/image (18).png" alt="">
+              <p>See the sustainability efforts behind each of our products.</p>
+              <h3>Learn More</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+        <div class="dark">  <h2>Everlane On You</h2>
+          <p>Share your latest look with #EverlaneOnYou for a chance to be featured.</p>
+          <h3>Add Your Photo</h3></div>
+         <div class="laka">
+           <div class="dal">
+           <img class="img" src="images/4.png" alt="">
+           <div class="sade"><i id="sad" class="fa-solid fa-cart-shopping"></i></div>
+          </div>
+            <div class="dal">
+           <img class="img" src="images/5.png" alt="">
+           <div class="sade"><i id="sad" class="fa-solid fa-cart-shopping"></i></div>
+          </div>
+            <div class="dal">
+           <img class="img" src="images/6.png" alt="">
+           <div class="sade"><i id="sad" class="fa-solid fa-cart-shopping"></i></div>
+          </div>
+            <div class="dal">
+           <img class="img" src="images/7.png" alt="">
+           <div class="sade"><i id="sad" class="fa-solid fa-cart-shopping"></i></div>
+          </div>
+            <div class="dal">
+           <img class="img" src="images/8.png" alt="">
+           <div class="sade"><i id="sad" class="fa-solid fa-cart-shopping"></i></div>
+          </div>
+          <img class="vector" src="images/Vector (7).png" alt="">
+          <img class="vectoro" src="images/Vector (8).png" alt="">
+         </div>
+
+        </div>
+      </section>
+      <section>
+        <div class="container">
+<div class="oq">
+  <div class="sariq">
+    <img class="imagef" src="images/image (19).png" alt="">
+    <h2>Complimentary Shipping</h2>
+    <p>Enjoy free shipping on U.S. orders over $100.</p>
+  </div>
+  <div class="sariq">
+    <img class="imagef" src="images/image (20).png" alt="">
+    <h2>Consciously Crafted</h2>
+    <p>Designed with you and the planet in mind.</p>
+  </div>
+  <div class="sariq">
+    <img class="imagef" src="images/image (21).png" alt="">
+    <h2>Come Say Hi</h2>
+    <p>We have 11 stores across the U.S.</p>
+  </div>
+</div>
+        </div>
+      </section>
+    </main>
+    <footer >
+      <div class="container">
+<div class="sare">
+  <div>
+    <h2 class="darw">Acount</h2>
+   <ol class="wer">
+    <li><a href="#">Log In</a></li>
+    <li><a href="#">Sign Up</a></li>
+    <li><a href="#">Redeem a Gift Card</a></li>
+   </ol>
+  </div>
+  <div>
+    <h2 class="darw">Company</h2>
+    <ol class="wer">
+      <li>About</li>
+      <li>Environmental Initiatives</li>
+      <li>Factories</li>
+      <li>DEI</li>
+      <li>Careers</li>
+      <li>International</li>
+      <li>Accessibility</li>
+    </ol>
+  </div>
+  <div>
+    <h2 class="darw">Get Help</h2>
+    <ol class="wer">
+      <li>Help Center</li>
+      <li>Return Policy</li>
+      <li>Shipping Info</li>
+      <li>Bulk Orders</li>
+    </ol>
+  </div>
+  <div>
+    <h2 class="darw">Connect</h2>
+    <ol class="wer">
+      <li>Facebook</li>
+      <li>Instagram</li>
+      <li>Twitter</li>
+      <li>Affiliates</li>
+      <li>Out Stores</li>
+    </ol>
+
+  </div>
+  <div class="eml">
+    <input class="salom" type="text" placeholder="Email Address">
+    <button class="fan">
+      <img src="images/ArrowRight.png" alt="">
+    </button>
+  </div>
+</div>
+<div>
+  <ol class="lases">
+    <li>Privacy Policy</li>
+    <li>Terms of Service</li>
+    <li>Do Not Sell or Share My Personal Information</li>
+    <li>CS Supply Chain Transparency</li>
+    <li>Vendor Code of Conduct</li>
+    <li>Sitemap Pages</li>
+    <li>Sitemap Products</li>
+  </ol>
+  <p class="daka">© 2023 All Rights Reserved</p>
+</div>
+
+      </div>
+    </footer>
+     <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+    <div
+      id="snow"
+      style="
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        z-index: 1;
+      "
+    ></div>
+
+  
+
+<script src="./main.js"></script>
+  </body>
+</html>
